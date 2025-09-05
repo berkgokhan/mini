@@ -1,0 +1,23 @@
+---
+import "../styles/main.css";
+
+const { frontmatter } = Astro.props;
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+		<title>{frontmatter.title}</title>
+		<meta name="description" content={frontmatter.description} />
+		<meta name="generator" content={Astro.generator} />
+	</head>
+
+	<body class="bg-surface text-on-surface font-sans">
+		<main id="main" class="min-w-minimum max-w-base mx-auto ">
+			<slot />
+		</main>
+	</body>
+</html>

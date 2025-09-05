@@ -1,0 +1,13 @@
+{
+	"extends": "astro/tsconfigs/strictest",
+	"compilerOptions": {
+		"baseUrl": ".",
+		"paths": {
+			"@components/*": [ "src/components/*" ],
+			"@layouts/*": [ "src/layouts/*" ]
+		},
+		"plugins": [
+			{ "name": "@astrojs/ts-plugin" },
+		],
+	},
+}

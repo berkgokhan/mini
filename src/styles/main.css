@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+@import "tailwindcss";
+/* @import "tailwindcss/preflight" layer(base); */
+/* @import "tailwindcss/utilities" layer(utilities); */
+
+@theme {
+	--breakpoint-*: initial;
+	--breakpoint-minimum: 16rem;
+	--breakpoint-base: 40rem;
+	--breakpoint-maximum: 64rem;
+
+	--container-*: initial;
+	--container-minimum: 16rem;
+	--container-base: 40rem;
+	--container-maximum: 64rem;
+
+	--font-sans: "Quicksand", sans-serif;
+	--font-mono: "IBM Plex Mono", monospace;
+	/* --font-mono: "Consolas", monospace; */
+
+	--color-*: initial;
+	--color-surface: #FFF8F7;
+	--color-on-surface: #201A1B;
+	--color-surface-container-high: #EFE6E7;
+	--color-outline: #a39193;
+	--color-outline-variant: #D6C2C4;
+}
+
+:is(#main) { @apply text-[1rem] leading-[1.6rem]; }
+
+:is(#main) h1 { @apply text-[2rem]; }
+:is(#main) h2 { @apply text-[1.5rem]; }
+:is(#main) h3 { @apply text-[1.25rem]; }
+:is(#main) h4 { @apply text-[1.125rem]; }
+:is(#main) h5 { @apply text-[1rem]; }
+:is(#main) h6 { @apply text-[1rem]; }
+
+:is(#main) h1 { @apply font-bold; }
+:is(#main) h2 { @apply font-semibold; }
+:is(#main) h3 { @apply font-medium; }
+:is(#main) h4 { @apply font-medium; }
+:is(#main) h5 { @apply font-normal; }
+:is(#main) h6 { @apply font-normal; }
+
+:is(#main) h1 { @apply mt-12 mb-8; }
+:is(#main) h2 { @apply mt-10 mb-6; }
+:is(#main) h3 { @apply mt-6 mb-4; }
+:is(#main) h4 { @apply mt-6 mb-4; }
+:is(#main) h5 { @apply mt-6 mb-4; }
+:is(#main) h6 { @apply mt-6 mb-4; }
+
+:is(#main) p { @apply my-4 text-[1rem] leading-[1.6rem]; }
+:is(#main) p strong { @apply font-[600]; }
+:is(#main) p em { @apply italic; }
+:is(#main) p a { @apply underline underline-offset-4; }
+
+:is(#main) hr { @apply my-12; }
+
+:is(#main) code { @apply font-mono font-medium text-[0.75rem]; }
+
+:is(#main) pre { @apply p-4 py-2 my-4 rounded-sm; }
+:is(#main) :not(pre) > code { @apply px-2 py-0.5 rounded-sm; }
+:is(#main) :not(pre) > code { @apply bg-surface-container-high text-on-surface; }
+
+:is(#main) kbd { @apply font-mono text-[0.75rem] leading-[1em]; }
+:is(#main) kbd { @apply inline-block p-2 py-1 rounded-sm; }
+:is(#main) kbd { @apply bg-surface-container-high text-on-surface border border-outline-variant; }
+
+:is(#main) kbd > kbd { @apply mx-1; }
+:is(#main) kbd > kbd:first-child { @apply ms-0; }
+:is(#main) kbd > kbd:last-child { @apply me-0; }
+
+:is(#main) blockquote { @apply my-4 py-4 ps-4 border-s-4 border-outline-variant; }
+:is(#main) blockquote :first-child { @apply mt-0; }
+:is(#main) blockquote :last-child { @apply mb-0; }
+
+:is(#main) li { @apply text-[1rem]; }
+:is(#main) li ::marker { @apply font-bold text-[1em]; }
+:is(#main) li:has(> h1) { @apply text-[2rem]; }
+:is(#main) li:has(> h2) { @apply text-[1.5rem]; }
+:is(#main) li:has(> h3) { @apply text-[1.25rem]; }
+:is(#main) li:has(> h4) { @apply text-[1.125rem]; }
+:is(#main) li:has(> h5) { @apply text-[1rem]; }
+:is(#main) li:has(> h6) { @apply text-[1rem]; }
+
+:is(#main) :is(ol, ul) { @apply my-2 ms-4 list-outside; }
+:is(#main) li > :is(ol, ul) { @apply my-0 }
+
+:is(#main) ol { @apply list-decimal; }
+:is(#main) ul { @apply list-[square]; }
+:is(#main) ul ul { @apply list-[circle]; }
+:is(#main) ul ul ul { @apply list-[disc]; }
+:is(#main) ul ul ul ul{ @apply list-[square]; }
+
+:is(#main) dl { @apply my-6; }
+:is(#main) dl dt { @apply my-2 mt-4 font-medium; }
+:is(#main) dl dt:first-child { @apply mt-0; }
+:is(#main) dl dd { @apply ms-4; }
+
+:is(#main) table { @apply w-full my-6 table-auto; }
+:is(#main) table { @apply text-[0.875rem] leading-[1.6] text-on-surface; }
+
+:is(#main) table thead th { @apply font-semibold; }
+:is(#main) table tbody td { @apply font-normal; }
+:is(#main) table tfoot td { @apply font-light; }
+
+:is(#main) table thead th { @apply text-start; }
+:is(#main) table tbody td { @apply text-start; }
+:is(#main) table tfoot td { @apply text-start; }
+
+:is(#main) table thead th { @apply align-bottom; }
+:is(#main) table tbody td { @apply align-baseline; }
+:is(#main) table tfoot td { @apply align-top; }
+
+:is(#main) table thead th { @apply p-2; }
+:is(#main) table thead th:first-child { @apply ps-0; }
+:is(#main) table thead th:last-child { @apply pe-0; }
+
+:is(#main) table tbody td { @apply p-2; }
+:is(#main) table tbody td:first-child { @apply ps-0; }
+:is(#main) table tbody td:last-child { @apply pe-0; }
+
+:is(#main) table tfoot td { @apply p-2; }
+:is(#main) table tfoot td:first-child { @apply ps-0; }
+:is(#main) table tfoot td:last-child { @apply pe-0; }
+
+:is(#main) table thead { @apply border-b border-b-on-surface; }
+:is(#main) table tfoot { @apply border-t border-t-on-surface; }
+
+/* bordered override
+:is(#main) table td { @apply border border-outline-variant; }
+
+:is(#main) table thead th { @apply p-2; }
+:is(#main) table thead th:first-child { @apply ps-2; }
+:is(#main) table thead th:last-child { @apply pe-2; }
+
+:is(#main) table tbody td { @apply p-2; }
+:is(#main) table tbody td:first-child { @apply ps-2; }
+:is(#main) table tbody td:last-child { @apply pe-2; }
+
+:is(#main) table tfoot td { @apply p-2; }
+:is(#main) table tfoot td:first-child { @apply ps-2; }
+:is(#main) table tfoot td:last-child { @apply pe-2; }
+*/
